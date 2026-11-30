@@ -225,7 +225,7 @@ for (const P of POSTS) {
       { "@type": "ListItem", position: 3, name: P.t, item: url }]
   }];
   if (faqs.length) graph.push({ "@type": "FAQPage", mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: strip(q), acceptedAnswer: { "@type": "Answer", text: strip(a) } })) });
-  let h = seoHead(postTpl, { title: `${P.seo || P.t} · Doon Dekho`, desc, url, image: imgURL(P.img), type: "article", ld: { "@context": "https://schema.org", "@graph": graph } });
+  let h = seoHead(postTpl, { title: `${P.seo || P.t} · Doon Dekho`, desc, url, image: imgURL(P.img), type: "article", ld: { "@context": "https://schema.org", "@graph": graph }, noindex: !!P.noindex });
   // visible "Updated" date when the post changed after it was published (content freshness)
   const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   const human = iso => { const [y, m, d] = iso.split("-").map(Number); return `${d} ${MON[m - 1]} ${y}`; };
@@ -237,7 +237,7 @@ for (const P of POSTS) {
   const more = mentioned.length ? `\n<h2>Places in this story</h2><ul class="list">${mentioned.map(([o, pu]) => `<li><a href="${pu}">${esc(o.n)}</a></li>`).join("")}</ul>` : "";
   h = fill(fill(h, "abody", bodyHTML(P)), "aplaces", more);
   write(`blog/${P.slug}/index.html`, h);
-  add(u, "0.8", modified);
+  if (!P.noindex) add(u, "0.8", modified);
 }
 // the bare template should never be indexed
 write("post.html", seoHead(postTpl, { title: "Journal · Doon Dekho", desc: "Stories from Dehradun.", url: `${SITE}/blog/`, image: BRAND_OG, noindex: true }));
@@ -331,7 +331,8 @@ const SCHEMA_TYPE = {
   attractions: "TouristAttraction", spiritual: "PlaceOfWorship", nature: "TouristAttraction", "hidden-gems": "TouristAttraction"
 };
 // A place page is indexed when it says something specific; thin ones stay live for visitors but out of Google.
-const indexable = (p, isGem) => isGem || (p.d || "").length >= 90 || !!p.tip;
+// Listings written from public sources (not visited) stay out of Google until verified, unless keepIndex is set.
+const indexable = (p, isGem) => !(p.sourced && !p.keepIndex) && (isGem || (p.d || "").length >= 90 || !!p.tip);
 const shell = (() => {
   const c = read("credits.html");
   const head = c.slice(0, c.indexOf("<body"));
