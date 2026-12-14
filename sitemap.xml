@@ -46,12 +46,12 @@
   <url><loc>https://doondekho.in/explore/food/cafes/</loc><lastmod>2026-11-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/food/bakeries/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/food/restaurants/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://doondekho.in/explore/shopping/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://doondekho.in/explore/shopping/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://doondekho.in/explore/shopping/markets/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/shopping/local-produce/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/shopping/clothing/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/shopping/books-gifts/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://doondekho.in/explore/shopping/malls/</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://doondekho.in/explore/shopping/malls/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/grooming/</loc><lastmod>2026-11-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://doondekho.in/explore/grooming/salons/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/grooming/barbers/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
@@ -64,8 +64,8 @@
   <url><loc>https://doondekho.in/explore/health/</loc><lastmod>2026-11-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://doondekho.in/explore/health/gyms/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/health/yoga/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://doondekho.in/explore/education/</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://doondekho.in/explore/education/schools/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://doondekho.in/explore/education/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://doondekho.in/explore/education/schools/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/education/universities/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/education/colleges/</loc><lastmod>2026-10-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/education/medical/</loc><lastmod>2026-10-28</lastmod><priority>0.6</priority></url>
@@ -73,10 +73,10 @@
   <url><loc>https://doondekho.in/explore/education/institutes/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/education/coaching/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/education/libraries/</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://doondekho.in/explore/places/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://doondekho.in/explore/places/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://doondekho.in/explore/places/attractions/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/places/hidden-gems/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://doondekho.in/explore/places/spiritual/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://doondekho.in/explore/places/spiritual/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/places/nature/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/places/parks/</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
   <url><loc>https://doondekho.in/explore/stays/</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
