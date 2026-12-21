@@ -271,7 +271,7 @@ const itemList = (name, items) => ({
   itemListElement: items.map((p, i) => { const u = urlOfItem(p); return { "@type": "ListItem", position: i + 1, name: p.n, ...(u ? { url: SITE + u } : {}) }; })
 });
 const exRoot = seoHead(exTpl, {
-  title: "Explore Dehradun by Category: Food, Places, Shopping, Schools · Doon Dekho",
+  title: "Explore Dehradun by Category: Food, Places, Shops, Schools · Doon Dekho",
   desc: "Every part of Dehradun sorted by category: food, shopping, grooming, pets, fitness, education, places to visit, stays and services.",
   url: `${SITE}/explore/`, image: imgURL("hero-valley"),
   ld: { "@context": "https://schema.org", "@graph": [
